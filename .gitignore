@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# C++
+backend/build/
+backend/**/*.o
+backend/**/*.obj
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Logs
+*.log
+
+# Env
+.env
